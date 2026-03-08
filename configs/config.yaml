@@ -1,0 +1,17 @@
+dataset:
+  target_images_dir: "data/raw/target_domain/images"
+  target_labels_dir: "data/raw/target_domain/labels" # Optional
+  num_classes: 9
+  in_channels: 4
+
+evaluation:
+  batch_size: 1
+  num_workers: 4
+  weights: "checkpoints/best_wfn.pth"
+  save_predictions: true
+  output_dir: "inference_results"
+
+model:
+  embed_dim: 128
+  n_segments: 200
+  num_prototypes: 512
